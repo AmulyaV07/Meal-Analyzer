@@ -1,0 +1,57 @@
+Day,Meal,Food,Calories,Protein,Carbs,Fat
+Monday,Breakfast,Oats with Banana,320,12,55,6
+Monday,Snack,Almonds,180,6,7,15
+Monday,Lunch,Grilled Chicken Rice,620,38,70,14
+Monday,Snack,Apple,95,0,25,0
+Monday,Dinner,Paneer Sabzi,450,22,30,18
+Monday,Snack,Milk,150,8,12,4
+Monday,Late Night,Green Tea,5,0,1,0
+Monday,Extra,Protein Shake,180,25,8,3
+Tuesday,Breakfast,Egg Sandwich,340,18,32,12
+Tuesday,Snack,Orange,80,1,18,0
+Tuesday,Lunch,Pasta Alfredo,700,20,90,28
+Tuesday,Snack,Chips,160,2,15,10
+Tuesday,Dinner,Vegetable Khichdi,420,12,65,7
+Tuesday,Snack,Buttermilk,120,6,10,3
+Tuesday,Late Night,Biscuits,130,2,20,5
+Tuesday,Extra,Black Coffee,2,0,0,0
+Wednesday,Breakfast,Idli Sambar,270,9,42,5
+Wednesday,Snack,Banana,110,1,27,0
+Wednesday,Lunch,Chapati & Dal,520,18,65,10
+Wednesday,Snack,Tea & Biscuit,150,2,22,4
+Wednesday,Dinner,Chicken Curry & Rice,650,34,75,20
+Wednesday,Snack,Peanuts,170,8,6,14
+Wednesday,Late Night,Milk,140,7,12,4
+Wednesday,Extra,Salad Bowl,90,2,15,2
+Thursday,Breakfast,Poha,230,6,40,5
+Thursday,Snack,Protein Bar,210,20,23,7
+Thursday,Lunch,Rajma Chawal,580,19,80,10
+Thursday,Snack,Fruit Salad,130,2,30,1
+Thursday,Dinner,Grilled Fish,400,32,8,14
+Thursday,Snack,Yogurt,100,6,12,2
+Thursday,Late Night,Soup,160,4,20,7
+Thursday,Extra,Black Coffee,2,0,0,0
+Friday,Breakfast,Paratha & Curd,390,9,48,17
+Friday,Snack,Grapes,90,1,22,0
+Friday,Lunch,Biryani,700,24,80,22
+Friday,Snack,Corn,130,3,25,2
+Friday,Dinner,Masala Dosa,450,10,60,15
+Friday,Snack,Chocolates,160,2,20,8
+Friday,Late Night,Green Tea,5,0,1,0
+Friday,Extra,Milkshake,280,7,40,8
+Saturday,Breakfast,Pancakes,400,10,60,12
+Saturday,Snack,Nuts Mix,200,6,10,16
+Saturday,Lunch,Pizza Slice,480,16,55,18
+Saturday,Snack,Samosa,150,3,16,9
+Saturday,Dinner,Chicken Fried Rice,650,28,75,20
+Saturday,Snack,Coffee,80,2,10,2
+Saturday,Late Night,Fruit Juice,180,1,40,0
+Saturday,Extra,Protein Shake,200,25,9,4
+Sunday,Breakfast,Omelette & Toast,350,20,28,14
+Sunday,Snack,Biscuits,110,2,19,5
+Sunday,Lunch,Pasta Arrabiata,620,18,85,15
+Sunday,Snack,Smoothie,210,5,38,2
+Sunday,Dinner,Paneer Biryani,650,25,75,18
+Sunday,Snack,Nachos,170,3,20,10
+Sunday,Late Night,Milk,140,7,12,4
+Sunday,Extra,Tea,30,0,7,0
